@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ALL PLANETS</title>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=Manrope:wght@400;500;800&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=Manrope:wght@400;500;800&family=Roboto:wght@400&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         * {
@@ -175,8 +178,13 @@
         }
 
         @keyframes rotate {
-            from { transform: translate(-50%, -50%) rotate(0deg); }
-            to { transform: translate(-50%, -50%) rotate(360deg); }
+            from {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            to {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
         }
 
         .planet-glow {
@@ -194,6 +202,7 @@
         .slide.sun {
             background: radial-gradient(circle, rgba(255, 161, 0, 0.1) 0%, rgb(12, 0, 12) 100%);
         }
+
         .slide.sun .planet-glow {
             box-shadow: rgb(255, 159, 43) 0px 0px 90.5889px 0px;
         }
@@ -201,6 +210,7 @@
         .slide.mercury {
             background: radial-gradient(circle, rgba(222, 252, 252, 0.1) 0%, rgb(0, 4, 12) 100%);
         }
+
         .slide.mercury .planet-image {
             box-shadow: rgba(255, 255, 255, 0.3) 0px 0px 54.0667px 0px;
         }
@@ -208,6 +218,7 @@
         .slide.venus {
             background: radial-gradient(circle, rgba(201, 86, 20, 0.15) 0%, rgb(0, 0, 12) 100%);
         }
+
         .slide.venus .planet-image {
             box-shadow: rgba(255, 206, 147, 0.3) 0px 0px 54.0667px 0px;
         }
@@ -215,6 +226,7 @@
         .slide.earth {
             background: radial-gradient(circle, rgba(26, 214, 253, 0.1) 0%, rgb(0, 4, 12) 100%);
         }
+
         .slide.earth .planet-image {
             box-shadow: rgba(255, 255, 255, 0.3) 0px 0px 54.0667px 0px;
         }
@@ -222,6 +234,7 @@
         .slide.mars {
             background: radial-gradient(circle, rgba(226, 97, 22, 0.15) 0%, rgb(0, 0, 12) 100%);
         }
+
         .slide.mars .planet-image {
             box-shadow: rgba(255, 206, 147, 0.3) 0px 0px 54.0667px 0px;
         }
@@ -229,6 +242,7 @@
         .slide.jupiter {
             background: radial-gradient(circle, rgba(226, 97, 22, 0.15) 0%, rgb(0, 4, 12) 100%);
         }
+
         .slide.jupiter .planet-image {
             box-shadow: rgba(255, 240, 226, 0.25) 0px 0px 54.0667px 0px;
         }
@@ -236,6 +250,7 @@
         .slide.saturn {
             background: radial-gradient(circle, rgba(26, 214, 253, 0.1) 0%, rgb(0, 4, 12) 100%);
         }
+
         .slide.saturn .planet-image {
             box-shadow: rgba(255, 248, 201, 0.5) 0px 0px 54.0667px 0px;
         }
@@ -243,6 +258,7 @@
         .slide.uranus {
             background: radial-gradient(circle, rgba(0, 255, 229, 0.1) 0%, rgb(0, 4, 12) 100%);
         }
+
         .slide.uranus .planet-image {
             box-shadow: rgba(255, 255, 255, 0.3) 0px 0px 54.0667px 0px;
         }
@@ -250,6 +266,7 @@
         .slide.neptune {
             background: radial-gradient(circle, rgba(26, 214, 253, 0.1) 0%, rgb(12, 0, 3) 100%);
         }
+
         .slide.neptune .planet-image {
             box-shadow: rgba(186, 208, 221, 0.41) 0px 0px 10.3583px 0px;
             width: 121px;
@@ -272,7 +289,8 @@
             align-items: center;
         }
 
-        .nav-left, .nav-right {
+        .nav-left,
+        .nav-right {
             display: flex;
             align-items: center;
         }
@@ -334,9 +352,17 @@
             background: white;
         }
 
-        .menu-line:nth-child(1) { width: 15px; }
-        .menu-line:nth-child(2) { width: 30px; }
-        .menu-line:nth-child(3) { width: 20px; }
+        .menu-line:nth-child(1) {
+            width: 15px;
+        }
+
+        .menu-line:nth-child(2) {
+            width: 30px;
+        }
+
+        .menu-line:nth-child(3) {
+            width: 20px;
+        }
 
         .logo {
             width: 177px;
@@ -419,7 +445,9 @@
                 gap: 30px;
             }
 
-            .slide-info, .planet-center, .planet-stats {
+            .slide-info,
+            .planet-center,
+            .planet-stats {
                 max-width: 100%;
             }
 
@@ -438,12 +466,14 @@
                 margin: 20px auto;
             }
 
-            .header, .navigation {
+            .header,
+            .navigation {
                 padding: 20px;
             }
         }
     </style>
 </head>
+
 <body>
     <!-- Header -->
     <header class="header">
@@ -453,7 +483,7 @@
                 <div class="menu-line"></div>
                 <div class="menu-line"></div>
             </div>
-            
+
             <div class="social-links">
                 <a href="#" class="social-link">
                     <i class="fab fa-facebook-f"></i>
@@ -471,39 +501,57 @@
     <!-- Side Navigation -->
     <nav class="side-nav" id="sideNav">
         <div class="planet-nav-item" onclick="goToSlide(0)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/sun6.png'); width: 51px; height: 51px;"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/sun6.png'); width: 51px; height: 51px;">
+            </div>
             <div class="planet-nav-text">sun</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(1)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mercury.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mercury.png');">
+            </div>
             <div class="planet-nav-text">mercury</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(2)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/venus.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/venus.png');">
+            </div>
             <div class="planet-nav-text">venus</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(3)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/earth.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/earth.png');">
+            </div>
             <div class="planet-nav-text">earth</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(4)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mars.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mars.png');">
+            </div>
             <div class="planet-nav-text">mars</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(5)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/jupiter.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/jupiter.png');">
+            </div>
             <div class="planet-nav-text">jupiter</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(6)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/saturn.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/saturn.png');">
+            </div>
             <div class="planet-nav-text">saturn</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(7)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/uranus.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/uranus.png');">
+            </div>
             <div class="planet-nav-text">uranus</div>
         </div>
         <div class="planet-nav-item" onclick="goToSlide(8)">
-            <div class="planet-nav-icon" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/neptune.png');"></div>
+            <div class="planet-nav-icon"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/neptune.png');">
+            </div>
             <div class="planet-nav-text">neptune</div>
         </div>
     </nav>
@@ -514,16 +562,22 @@
         <div class="slide sun active">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
             <div class="planet-glow"></div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/sun6.png'); width: 552px; height: 551px;"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/sun6.png'); width: 552px; height: 551px;">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">1 / 9</div>
-                        <div class="slide-description">The Sun is a 4.5 billion-year-old yellow dwarf star – a hot glowing ball of hydrogen and helium – at the center of our solar system. It's about 150 million kilometers from Earth and it's our solar system's only star.</div>
+                        <div class="slide-description">The Sun is a 4.5 billion-year-old yellow dwarf star – a hot
+                            glowing ball of hydrogen and helium – at the center of our solar system. It's about 150
+                            million kilometers from Earth and it's our solar system's only star.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -556,15 +610,21 @@
         <div class="slide mercury">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mercury.png');"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mercury.png');">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">2 / 9</div>
-                        <div class="slide-description">The smallest planet in our solar system and nearest to the Sun, Mercury is only slightly larger than Earth's Moon. Mercury is the fastest planet, zipping around the Sun every 88 Earth days.</div>
+                        <div class="slide-description">The smallest planet in our solar system and nearest to the Sun,
+                            Mercury is only slightly larger than Earth's Moon. Mercury is the fastest planet, zipping
+                            around the Sun every 88 Earth days.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -597,15 +657,21 @@
         <div class="slide venus">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/venus.png');"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/venus.png');">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">3 / 9</div>
-                        <div class="slide-description">Venus is a terrestrial planet and is sometimes called Earth's "sister planet" because of their similar size, mass, proximity to the Sun, and bulk composition. It is radically different from Earth in other respects.</div>
+                        <div class="slide-description">Venus is a terrestrial planet and is sometimes called Earth's
+                            "sister planet" because of their similar size, mass, proximity to the Sun, and bulk
+                            composition. It is radically different from Earth in other respects.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -638,15 +704,21 @@
         <div class="slide earth">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/earth.png');"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/earth.png');">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">4 / 9</div>
-                        <div class="slide-description">Earth is the third planet from the Sun and the only astronomical object known to harbor life. While large amounts of water can be found throughout the Solar System, only Earth sustains liquid surface water.</div>
+                        <div class="slide-description">Earth is the third planet from the Sun and the only astronomical
+                            object known to harbor life. While large amounts of water can be found throughout the Solar
+                            System, only Earth sustains liquid surface water.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -679,15 +751,21 @@
         <div class="slide mars">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mars.png');"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/mars.png');">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">5 / 9</div>
-                        <div class="slide-description">Mars is a terrestrial planet with a thin atmosphere, with surface features reminiscent of the impact craters of the Moon, and the valleys, deserts and polar ice caps of Earth.</div>
+                        <div class="slide-description">Mars is a terrestrial planet with a thin atmosphere, with surface
+                            features reminiscent of the impact craters of the Moon, and the valleys, deserts and polar
+                            ice caps of Earth.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -720,15 +798,21 @@
         <div class="slide jupiter">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/jupiter.png');"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/jupiter.png');">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">6 / 9</div>
-                        <div class="slide-description">Jupiter is the fifth planet from the Sun and the largest in the Solar System. It is a gas giant with a mass more than two and a half times that of all the other planets in the Solar System combined</div>
+                        <div class="slide-description">Jupiter is the fifth planet from the Sun and the largest in the
+                            Solar System. It is a gas giant with a mass more than two and a half times that of all the
+                            other planets in the Solar System combined</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -761,16 +845,24 @@
         <div class="slide saturn">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/saturn.png');"></div>
-            <div class="saturn-rings" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-9.7677deg); width: 994px; height: 367px; background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/saturn_ring.png'); background-size: cover; background-repeat: no-repeat; background-position: center; z-index: 6;"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/saturn.png');">
+            </div>
+            <div class="saturn-rings"
+                style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-9.7677deg); width: 994px; height: 367px; background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/saturn_ring.png'); background-size: cover; background-repeat: no-repeat; background-position: center; z-index: 6;">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">7 / 9</div>
-                        <div class="slide-description">Saturn is the sixth planet from the Sun and the second-largest planet in our solar system. Saturn is not the only planet to have rings, but none are as spectacular or as complex as Saturn's. Saturn also has dozens of moons.</div>
+                        <div class="slide-description">Saturn is the sixth planet from the Sun and the second-largest
+                            planet in our solar system. Saturn is not the only planet to have rings, but none are as
+                            spectacular or as complex as Saturn's. Saturn also has dozens of moons.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -803,15 +895,21 @@
         <div class="slide uranus">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/uranus.png');"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/uranus.png');">
+            </div>
             <div class="slide-content">
                 <div class="content-row">
                     <div class="slide-info">
                         <div class="slide-counter">8 / 9</div>
-                        <div class="slide-description">The seventh planet from the Sun with the third largest diameter in our solar system, Uranus is very cold and windy. It is surrounded by 13 faint rings and 27 small moons as it rotates at a nearly 90-degree angle from the plane of its orbit.</div>
+                        <div class="slide-description">The seventh planet from the Sun with the third largest diameter
+                            in our solar system, Uranus is very cold and windy. It is surrounded by 13 faint rings and
+                            27 small moons as it rotates at a nearly 90-degree angle from the plane of its orbit.</div>
                         <a href="#" class="learn-more">learn more</a>
                     </div>
                     <div class="planet-center">
@@ -844,10 +942,14 @@
         <div class="slide neptune">
             <div class="slide-bg">
                 <video autoplay muted loop>
-                    <source src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4" type="video/mp4">
+                    <source
+                        src="https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/galaxy.mp4"
+                        type="video/mp4">
                 </video>
             </div>
-            <div class="planet-image" style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/neptune.png'); position: absolute; top: 50%; left: 10%; transform: translate(-50%, -50%); width: 121px; height: 120px;"></div>
+            <div class="planet-image"
+                style="background-image: url('https://www.sliderrevolution.com/wp-content/uploads/revslider/solar-system-showcase-slider/neptune.png'); position: absolute; top: 50%; left: 10%; transform: translate(-50%, -50%); width: 121px; height: 120px;">
+            </div>
             <div class="slide-content" style="justify-content: center; align-items: center; text-align: center;">
                 <div class="content-row" style="flex-direction: column; align-items: center; max-width: 600px;">
                     <div class="planet-center" style="order: 1; margin-bottom: 30px;">
@@ -857,25 +959,35 @@
                     <div style="display: flex; justify-content: space-between; width: 100%; order: 2;">
                         <div style="flex: 1; text-align: left;">
                             <div class="slide-counter" style="display: none;">9 / 9</div>
-                            <div class="slide-description" style="font-size: 7px; line-height: 9px; margin-bottom: 9px;">Neptune is the eighth and farthest-known Solar planet from the Sun. In the Solar System, it is the fourth-largest planet by diameter, the third-most-massive planet, and the densest giant planet.</div>
-                            <a href="#" class="learn-more" style="font-size: 6px; letter-spacing: 0.470833px; line-height: 7px; display: none;">learn more</a>
+                            <div class="slide-description"
+                                style="font-size: 7px; line-height: 9px; margin-bottom: 9px;">Neptune is the eighth and
+                                farthest-known Solar planet from the Sun. In the Solar System, it is the fourth-largest
+                                planet by diameter, the third-most-massive planet, and the densest giant planet.</div>
+                            <a href="#" class="learn-more"
+                                style="font-size: 6px; letter-spacing: 0.470833px; line-height: 7px; display: none;">learn
+                                more</a>
                         </div>
                         <div style="flex: 1; text-align: right;">
                             <div class="stat-item" style="margin-bottom: 0;">
                                 <div class="stat-label" style="font-size: 9px; line-height: 9px;">Length of Year</div>
-                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">165 Earth Days</div>
+                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">
+                                    165 Earth Days</div>
                             </div>
                             <div class="stat-item" style="margin-bottom: 0; margin-top: -7px;">
                                 <div class="stat-label" style="font-size: 9px; line-height: 9px;">Planet Type</div>
-                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">Ice Giant</div>
+                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">
+                                    Ice Giant</div>
                             </div>
                             <div class="stat-item" style="margin-bottom: 0; margin-top: -7px;">
                                 <div class="stat-label" style="font-size: 9px; line-height: 9px;">Radius</div>
-                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">24,622 kilometers</div>
+                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">
+                                    24,622 kilometers</div>
                             </div>
                             <div class="stat-item" style="margin-bottom: 0; margin-top: -7px;">
-                                <div class="stat-label" style="font-size: 9px; line-height: 9px;">distance from sun</div>
-                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">4,475,931,034 km</div>
+                                <div class="stat-label" style="font-size: 9px; line-height: 9px;">distance from sun
+                                </div>
+                                <div class="stat-value" style="font-size: 7px; line-height: 8px; padding-left: 71px;">
+                                    4,475,931,034 km</div>
                             </div>
                         </div>
                     </div>
@@ -964,7 +1076,7 @@
         }
 
         // Keyboard navigation
-        document.addEventListener('keydown', function(e) {
+        document.addEventListener('keydown', function (e) {
             if (e.key === 'ArrowLeft') {
                 previousSlide();
             } else if (e.key === 'ArrowRight') {
@@ -978,11 +1090,11 @@
         let touchStartX = 0;
         let touchEndX = 0;
 
-        document.addEventListener('touchstart', function(e) {
+        document.addEventListener('touchstart', function (e) {
             touchStartX = e.changedTouches[0].screenX;
         });
 
-        document.addEventListener('touchend', function(e) {
+        document.addEventListener('touchend', function (e) {
             touchEndX = e.changedTouches[0].screenX;
             handleSwipe();
         });
@@ -990,7 +1102,7 @@
         function handleSwipe() {
             const swipeThreshold = 50;
             const diff = touchStartX - touchEndX;
-            
+
             if (Math.abs(diff) > swipeThreshold) {
                 if (diff > 0) {
                     nextSlide();
@@ -1001,10 +1113,10 @@
         }
 
         // Close side nav when clicking outside
-        document.addEventListener('click', function(e) {
+        document.addEventListener('click', function (e) {
             const sideNav = document.getElementById('sideNav');
             const menuIcon = document.querySelector('.menu-icon');
-            
+
             if (!sideNav.contains(e.target) && !menuIcon.contains(e.target)) {
                 closeSideNav();
             }
@@ -1014,7 +1126,7 @@
         startAutoplay();
 
         // Pause autoplay when tab is not visible
-        document.addEventListener('visibilitychange', function() {
+        document.addEventListener('visibilitychange', function () {
             if (document.hidden) {
                 stopAutoplay();
             } else if (isAutoplay) {
@@ -1023,4 +1135,5 @@
         });
     </script>
 </body>
+
 </html>
